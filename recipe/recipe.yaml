@@ -1,5 +1,5 @@
 context:
-  version: "0.9.0"
+  version: "0.9.1"
   python_min: "3.11"
 
 package:
@@ -7,8 +7,8 @@ package:
   version: ${{ version }}
 
 source:
-  url: https://files.pythonhosted.org/packages/c4/3d/c9d3559946a4e268260b5a40351681c26a6da6472776483bda9f6e8768a1/openamundsen_da-${{ version }}.tar.gz
-  sha256: 5a73ca4a404a33242a0f37fe67721c05473a0fda22ceb82d8f81fdf3b6a35e16
+  url: https://files.pythonhosted.org/packages/42/6f/2fc404285df6871337b5159c7e5640fa5af301c90e2a3ba123e627d4caf9/openamundsen_da-${{ version }}.tar.gz
+  sha256: 1454b7d2fb2a7cbd414de2b5ec537cdf8ca0e1a0e637167b66140f4bcfe8df44
 
 build:
   noarch: python
@@ -56,15 +56,15 @@ tests:
       - openamundsen-da --version
 
 about:
-  homepage: https://github.com/franzwagner-uibk/openamundsen_da
+  homepage: https://github.com/openamundsen/openamundsen-da
   summary: Data assimilation extension for openAMUNDSEN
   description: |
     openAMUNDSEN-DA assimilates satellite-based snow cover, wet snow extent
     and station observations into the openAMUNDSEN snow-hydrological model.
   license: MIT
   license_file: LICENSE
-  documentation: https://openamundsen-da.pages.dev/
-  repository: https://github.com/franzwagner-uibk/openamundsen_da
+  documentation: https://doc-da.openamundsen.org/
+  repository: https://github.com/openamundsen/openamundsen-da
 
 extra:
   recipe-maintainers:
