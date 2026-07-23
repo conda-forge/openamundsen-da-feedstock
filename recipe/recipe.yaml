@@ -1,5 +1,5 @@
 context:
-  version: "0.9.1"
+  version: "0.9.2"
   python_min: "3.11"
 
 package:
@@ -7,8 +7,8 @@ package:
   version: ${{ version }}
 
 source:
-  url: https://files.pythonhosted.org/packages/42/6f/2fc404285df6871337b5159c7e5640fa5af301c90e2a3ba123e627d4caf9/openamundsen_da-${{ version }}.tar.gz
-  sha256: 1454b7d2fb2a7cbd414de2b5ec537cdf8ca0e1a0e637167b66140f4bcfe8df44
+  url: https://files.pythonhosted.org/packages/2a/06/61b323a96f3994a9150d014d758340edf55efaf8f9e0a7cbebe65f91a09f/openamundsen_da-${{ version }}.tar.gz
+  sha256: 9ab8a13d34c5491f49422cee7d999b44b599da1295eb9a71d6b2a60e0e4668bd
 
 build:
   noarch: python
