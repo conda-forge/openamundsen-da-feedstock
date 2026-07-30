@@ -3,15 +3,15 @@ About openamundsen-da-feedstock
 
 Feedstock license: [BSD-3-Clause](https://github.com/conda-forge/openamundsen-da-feedstock/blob/main/LICENSE.txt)
 
-Home: https://github.com/franzwagner-uibk/openamundsen_da
+Home: https://github.com/openamundsen/openamundsen-da
 
 Package license: MIT
 
 Summary: Data assimilation extension for openAMUNDSEN
 
-Development: https://github.com/franzwagner-uibk/openamundsen_da
+Development: https://github.com/openamundsen/openamundsen-da
 
-Documentation: https://openamundsen-da.pages.dev/
+Documentation: https://doc-da.openamundsen.org/
 
 openAMUNDSEN-DA assimilates satellite-based snow cover, wet snow extent
 and station observations into the openAMUNDSEN snow-hydrological model.
